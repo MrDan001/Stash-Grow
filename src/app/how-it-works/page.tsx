@@ -3,7 +3,7 @@ import Link from "next/link";
 import {SiteHeader} from "@/components/site-header";
 import {Brand} from "@/components/brand";
 import {plans,naira} from "@/lib/plans";
-import {ArrowRight,ArrowUpRight,CalendarDays,CheckCircle2,ClipboardList,FileText,HelpCircle,ShieldCheck,Wallet,Receipt,Clock3,Sprout} from "lucide-react";
+import {ArrowRight,ArrowUpRight,CalendarDays,CheckCircle2,ClipboardList,FileText,ShieldCheck,Wallet,Receipt,Clock3,Sprout} from "lucide-react";
 
 const faqs=[
 ["Is the ₦5,000 fee part of my savings?","No. The club describes it as a one-time registration/access fee, separate from the contributions you make toward a savings plan."],
