@@ -1,2 +1,2 @@
-export const plans = [{amount:1000,sixMonth:182000,yearly:365000},{amount:2000,sixMonth:365000,yearly:730000},{amount:3000,sixMonth:547000,yearly:1095000},{amount:5000,sixMonth:912000,yearly:1825000},{amount:10000,sixMonth:1825000,yearly:3650000},{amount:20000,sixMonth:3650000,yearly:7300000}];
+export const plans = [{amount:1000,sixMonth:182000,yearly:365000},{amount:2000,sixMonth:365000,yearly:730000},{amount:3000,sixMonth:547000,yearly:1095000},{amount:5000,sixMonth:912000,yearly:1825000},{amount:10000,sixMonth:1825000,yearly:3650000}];
 export const naira=(amount:number)=>new Intl.NumberFormat("en-NG",{style:"currency",currency:"NGN",maximumFractionDigits:0}).format(amount);
