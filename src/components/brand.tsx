@@ -1,0 +1,2 @@
+import Link from "next/link";import { Sprout } from "lucide-react";
+export function Brand(){return <Link href="/" className="brand"><span className="brand-mark"><Sprout size={22}/></span><span className="brand-copy"><strong>STASH <i>&</i> GROW</strong><small>SAVINGS CLUB</small></span></Link>;}
